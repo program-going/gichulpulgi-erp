@@ -54,11 +54,11 @@ ERP 정보관리사 1급 · 2급(회계 · 인사 · 물류 · 생산) 실기 �
 
 실제 시험에서는 실기 프로그램 실행부터 로그인까지 직접 해야 합니다.
 
-실기 프로그램 실행과 로그인 방법도 연습하세요.
+실기 프로그램 실행과 로그인 방법도 따로 연습해야 합니다.
 
 ## 문의
 
-사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-erp/issues) 에 글로 남겨 주세요.
+사용 중 궁금한 점이나 오류는 [Issues](https://github.com/program-going/gichulpulgi-erp/issues) 에 글로 남깁니다.
 
 글을 남기려면 GitHub 로그인이 필요합니다.
 
